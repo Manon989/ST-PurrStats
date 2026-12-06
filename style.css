@@ -163,3 +163,5 @@ dialog.ps-overlay:has(.ps-capsule-popup){position:fixed!important;inset:0!import
 #ps-standalone .ps-report-top .ps-report-collect{order:1;min-width:0!important;min-height:36px;padding:6px 12px!important;border-radius:10px!important;font-size:12px!important;color:inherit!important;background:#ffffffa0!important;white-space:nowrap}
 #ps-standalone .ps-report-top .ps-report-collect:disabled{opacity:.65}
 @media(min-width:560px){.ps-badge-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+#ps-app-memories .ps-badge-export{min-height:28px;font-size:10px;padding:4px 8px;border-radius:8px!important;margin-top:3px}
