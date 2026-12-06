@@ -4,6 +4,13 @@ Every story leaves a little pawprint.
 
 SillyTavern 年度报告、角色纪念日与私人回忆收藏插件。
 
+## v0.9.2 · 独立 AI 模型选择
+
+- 三种报告的 AI 区域增加模型选择器：跟随当前模型、当前 Chat Completion 来源的原生下拉模型、手动模型 ID，以及酒馆连接管理器支持的已保存连接配置。读取已有列表，不额外查询模型接口；若列表为空，请先在酒馆原生连接页刷新。
+- 独立模型请求使用酒馆原生 createGenerationParameters 和 ChatCompletionService.sendRequest，对请求传入明确模型 ID，不修改全局模型、连接或预设。连接配置走原生 ConnectionManagerRequestService。所选模型偏好只保存模型 ID/配置 ID 与来源，不保存额外密钥。
+- 生成前显示所选模型或配置名称并确认费用；珍藏 AI 报告保留请求模型标签（不保证反代实际后端）。当前模型模式继续使用 generateRaw。旧版不支持独立请求时可使用跟随当前模型；不会静默切换为其他模型。
+- 语法、模型列表及模拟请求路由测试通过，尚未使用真实 API 验证；模型是否可用取决于当前连接和服务端，手动输入不保证模型存在。
+
 ## v0.9.1 · AI 纪念版
 
 - 年度报告、OC 纪念册、生日特刊均支持原生统计版与可选 AI 纪念版。手动点击生成，调用当前 SillyTavern `getContext().generateRaw`，复用现有 API 与模型，无需额外密钥或代理配置。
