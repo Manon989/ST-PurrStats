@@ -61,3 +61,23 @@ dialog#ps-standalone[hidden]{display:none!important}
 #ps-standalone .ps-oc-report h2{font-size:clamp(16px,5vw,21px);letter-spacing:.025em}
 #ps-standalone .ps-oc-report p{max-width:95%;line-height:1.75;overflow-wrap:anywhere}
 @media(max-height:420px){#ps-standalone .ps-oc-report-portrait{max-height:120px;width:auto;max-width:60%;border-radius:12px}#ps-standalone .ps-oc-report .ps-report-story{gap:6px;padding:5px}}
+
+/* v0.6 · birthday edition; isolated from the tavern theme */
+.ps-birthday-panel{display:grid;gap:12px;margin:14px;padding:16px;background:linear-gradient(145deg,#f9f3f5,#fffaf8 60%,#eef2fb);border:1px solid #e8dfe7;border-radius:16px;min-width:0}
+.ps-birthday-panel p{margin:0;letter-spacing:0;overflow-wrap:anywhere}.ps-birthday-panel .ps-world-head h3{color:#806277}
+.ps-birthday-panel .ps-primary{background:#9b788d!important;color:#fff!important;border-radius:10px!important}.ps-birthday-panel .ps-btn:disabled{opacity:.45;cursor:default}
+.ps-birthday-bg-preview{width:100%;max-height:140px;object-fit:cover;border-radius:12px}
+dialog.ps-overlay:has(.ps-birthday-card){position:fixed!important;inset:0!important;margin:0!important;max-width:none!important;max-height:none!important;width:100%!important;height:100%!important;height:100dvh!important;padding:12px!important;box-sizing:border-box!important;border:0!important;background:#25354a70!important;overflow:auto!important;align-items:safe center;justify-items:center}
+.ps-overlay .ps-birthday-card{background:linear-gradient(150deg,#fff9f5,#eae8f6);background-image:linear-gradient(150deg,#fff9f5dc,#f2e6efdb),var(--ps-birthday-bg,none);background-size:cover;background-position:center;border-radius:24px!important;color:#59445d;max-height:calc(100dvh - 24px);margin:auto;box-sizing:border-box;overflow-y:auto}
+.ps-birthday-card h2{color:#805d79!important;font-size:clamp(25px,8vw,38px)}.ps-birthday-card .ps-greeting{color:#69596d}.ps-birthday-card .ps-primary{background:#96768e!important;color:#fff!important;border-radius:12px!important;margin:5px 0}
+#ps-standalone .ps-birthday-report{background:radial-gradient(ellipse at 15% 10%,#fffaf2,#f6edf3 56%,#e3e8f5)!important;color:#745b78!important}
+#ps-standalone .ps-birthday-report.ps-report-3,#ps-standalone .ps-birthday-report.ps-report-5{background:radial-gradient(ellipse at 25% 20%,#fdf8f5,#e0e9f4)!important;color:#506785!important}
+#ps-standalone .ps-birthday-report.ps-report-7{background:radial-gradient(ellipse at 50% 25%,#faf7ff,#dcd9eb)!important;color:#6d567a!important}
+#ps-standalone .ps-birthday-report.ps-birthday-custom{background-image:linear-gradient(150deg,#fff9f5c9,#e8e2f0d9),var(--ps-birthday-bg)!important;background-position:center!important;background-size:cover!important}
+#ps-standalone .ps-birthday-report .ps-report-art{color:#b18ba5}
+#ps-standalone .ps-birthday-report .ps-report-top .ps-btn,#ps-standalone .ps-birthday-report .ps-report-controls .ps-btn{border-radius:50%!important;background:#ffffffa8!important;color:inherit!important;min-width:40px;min-height:40px}
+#ps-standalone .ps-birthday-report .ps-report-dots{gap:7px}
+#ps-standalone .ps-birthday-report .ps-report-dots .ps-btn{border-radius:50%!important;min-width:10px!important;width:10px!important;height:10px!important;min-height:10px!important;padding:0!important;overflow:hidden;font-size:0!important;border:0!important;background:#b5a6c1!important}
+#ps-standalone .ps-birthday-report .ps-report-dots .ps-primary{background:#805d79!important}
+#ps-standalone .ps-birthday-report.ps-report-6 h1{font-size:clamp(19px,5.8vw,28px);white-space:pre-wrap}#ps-standalone .ps-birthday-report.ps-report-6 p{white-space:pre-wrap;text-align:left;background:#ffffff80;padding:15px;border-radius:12px;line-height:1.85}
+@media(max-height:420px){.ps-overlay .ps-birthday-card{padding:12px}.ps-birthday-card .ps-portrait{max-width:100px;margin:6px auto}.ps-birthday-card h2{font-size:25px}}
