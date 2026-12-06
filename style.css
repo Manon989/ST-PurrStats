@@ -14,7 +14,7 @@
 .ps-app-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));flex:none;gap:0;padding:7px 9px calc(7px + env(safe-area-inset-bottom,0px));background:#fcfdff;border-top:1px solid #dce3ef;box-shadow:0 -5px 20px #556b8d09}
 .ps-app .ps-app-tab{background:transparent;border:0;border-radius:10px;display:grid;place-items:center;gap:1px;padding:4px 0;min-height:50px;min-width:0;font-size:11px;font-weight:500;color:#8997ab}
 .ps-app .ps-app-tab.ps-active{background:#eaf0f8;color:#526f99;font-weight:650}.ps-app-icon{font:25px/1.15 system-ui,sans-serif;display:block}
-#ps-app-shortcut{display:flex;align-items:center;justify-content:center;min-width:0;padding:0;cursor:pointer}#ps-app-shortcut:focus-visible{outline:1px solid currentColor;outline-offset:-2px}#ps-app-shortcut:hover .drawer-icon{opacity:1}
+#ps-app-shortcut{display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:0 5px;cursor:pointer;opacity:.8}#ps-app-shortcut:focus-visible{outline:1px solid currentColor;outline-offset:-2px}#ps-app-shortcut:hover{opacity:1}
 .ps-dossier{background:white;border:1px solid #dce3ef;border-radius:22px;overflow:hidden;box-shadow:0 5px 16px #526c9010;text-align:left}
 .ps-dossier-cover{padding:22px 17px 15px;background:linear-gradient(145deg,#e2eaf7,#f7f9fd);background:linear-gradient(145deg,color-mix(in srgb,var(--ps-accent) 24%,white),#f7f9fd)}
 .ps-dossier-hero{display:flex;gap:15px;align-items:center}.ps-dossier-hero .ps-portrait{width:96px;height:116px;border:3px solid white;border-radius:13px;box-shadow:0 5px 15px #61789f24}.ps-dossier-hero .ps-meta{gap:5px}.ps-dossier-kicker{font-size:9px!important;letter-spacing:.12em;font-family:system-ui,sans-serif;color:#7186a5!important}.ps-dossier-name{font-size:clamp(19px,6vw,28px);line-height:1.2;letter-spacing:.04em;color:#3f5370}.ps-dossier-en{font:italic 12px/1.4 Georgia,serif;color:#7086a5;overflow-wrap:anywhere}
@@ -25,3 +25,19 @@
 .ps-birthday-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
 .ps-app select.ps-input{appearance:auto;min-height:40px;cursor:pointer}.ps-app .ps-input[type=number]{font-variant-numeric:tabular-nums}
 @media(max-width:350px){.ps-app-view{padding:5px 0 20px}.ps-app .ps-root{padding:10px}.ps-dossier-hero .ps-portrait{width:75px;height:95px}.ps-app-top{padding-left:10px;padding-right:10px}.ps-dossier-cover{padding:16px 12px}}
+
+/* v0.3.2: isolate the app from browser/SillyTavern dialog defaults. */
+dialog#ps-standalone.ps-app{position:fixed!important;inset:0!important;margin:0!important;padding:0!important;box-sizing:border-box!important;width:100%!important;max-width:none!important;height:100%!important;height:100dvh!important;max-height:none!important;min-width:0!important;min-height:0!important;border:0!important;border-radius:0!important;transform:none!important;overflow:hidden!important}
+dialog#ps-standalone[hidden]{display:none!important}
+#ps-standalone .ps-report-in-app{position:absolute;inset:0;z-index:20;display:flex;align-items:stretch;justify-content:center;box-sizing:border-box;width:100%;height:100%;min-width:0;min-height:0;margin:0;padding:0;background:#e0e7f2;overflow:hidden;overscroll-behavior:contain;touch-action:pan-y}
+#ps-standalone .ps-report-in-app .ps-report-card{position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;width:100%;max-width:540px;height:100%;min-height:0;max-height:none;margin:0;padding:calc(14px + env(safe-area-inset-top,0px)) 18px calc(12px + env(safe-area-inset-bottom,0px));box-sizing:border-box;border:0;border-radius:0;overflow:hidden;gap:8px;box-shadow:none;animation:none}
+#ps-standalone .ps-report-in-app .ps-report-top,#ps-standalone .ps-report-in-app .ps-report-controls{flex:none;margin:0;min-height:40px}
+#ps-standalone .ps-report-in-app .ps-report-top .ps-btn{min-width:40px}
+#ps-standalone .ps-report-middle{flex:1 1 0;min-height:0;min-width:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;display:block;-webkit-overflow-scrolling:touch}
+#ps-standalone .ps-report-story{min-height:100%;height:auto;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding:14px 3px;box-sizing:border-box}
+#ps-standalone .ps-report-art{flex:none;font-size:clamp(48px,16vmin,100px);min-height:0;margin:4px 0}
+#ps-standalone .ps-report-dots{flex:none;margin:0}
+#ps-standalone .ps-report-dots .ps-btn{padding:0;width:20px;min-height:20px;border-radius:50%}
+#ps-standalone .ps-report-controls .ps-btn{min-width:44px}
+#ps-standalone .ps-report-controls .ps-btn:disabled{opacity:.45;cursor:default}
+@media(max-height:420px){#ps-standalone .ps-report-in-app .ps-report-card{padding-top:5px;padding-bottom:5px;gap:3px}#ps-standalone .ps-report-story{gap:6px;padding:5px}#ps-standalone .ps-report-art{font-size:40px}}
