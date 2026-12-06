@@ -81,3 +81,32 @@ dialog.ps-overlay:has(.ps-birthday-card){position:fixed!important;inset:0!import
 #ps-standalone .ps-birthday-report .ps-report-dots .ps-primary{background:#805d79!important}
 #ps-standalone .ps-birthday-report.ps-report-6 h1{font-size:clamp(19px,5.8vw,28px);white-space:pre-wrap}#ps-standalone .ps-birthday-report.ps-report-6 p{white-space:pre-wrap;text-align:left;background:#ffffff80;padding:15px;border-radius:12px;line-height:1.85}
 @media(max-height:420px){.ps-overlay .ps-birthday-card{padding:12px}.ps-birthday-card .ps-portrait{max-width:100px;margin:6px auto}.ps-birthday-card h2{font-size:25px}}
+
+/* v0.7 · private memories, stationery and time capsules */
+#ps-standalone .ps-app-nav{grid-template-columns:repeat(6,minmax(0,1fr))}
+#ps-standalone .ps-app-tab{min-width:0;padding:4px 0}
+#ps-app-memories .ps-head{background:radial-gradient(ellipse at 95% 15%,#f5e9e9 0%,transparent 45%),linear-gradient(145deg,#e1e8f5,#faf7f3);border-radius:18px}
+#ps-app-memories .ps-memory-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#ps-app-memories .ps-memory-actions .ps-btn{min-height:43px;min-width:0;font-size:13px;border-radius:12px!important}
+.ps-memory-compose:not(:empty),.ps-memory-section,.ps-memory-card{display:grid;gap:10px;background:#fffdfb;border:1px solid #e2e5ed;border-radius:16px;padding:14px;min-width:0}
+.ps-memory-compose:empty{display:none}.ps-memory-compose [hidden]{display:none!important}
+.ps-memory-section>summary,.ps-memory-letter>summary{cursor:pointer;color:#597298;font-weight:600;line-height:1.6;overflow-wrap:anywhere}
+.ps-memory-section[open]>summary{margin-bottom:12px}
+.ps-memory-list,.ps-memory-results,.ps-memory-excerpts{display:grid;gap:9px;min-width:0}
+.ps-memory-results{max-height:420px;overflow:auto;overscroll-behavior:contain;padding:2px}
+.ps-memory-source{display:grid;gap:7px;min-width:0;padding:10px 12px;background:#f3f6fb;border:1px solid #e4eaf3;border-radius:11px;overflow-wrap:anywhere}
+.ps-memory-source p{margin:0;white-space:pre-wrap;line-height:1.65;font-size:12px;color:#596d88}
+.ps-memory-source small{color:#8092ad}.ps-memory-source .ps-btn{justify-self:start;font-size:12px;min-height:32px;padding:5px 10px;border-radius:8px!important}
+.ps-memory-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#fffdf9,#f2f5fa);padding:18px 15px}
+.ps-memory-card>small{color:#8c98af;font:10px/1.5 system-ui,sans-serif;letter-spacing:.12em}
+.ps-memory-card h3{font-size:19px;line-height:1.4;margin:0;color:#455c7c;overflow-wrap:anywhere}
+.ps-memory-card p{margin:0;letter-spacing:0;overflow-wrap:anywhere}
+.ps-memory-card .ps-memory-letter{padding:11px 13px;background:#fffdfb;border:1px solid #e7e2da;border-radius:10px;min-width:0}
+.ps-memory-letter p{margin:12px 0 2px;white-space:pre-wrap;line-height:1.9;color:#5c6474}
+.ps-memory-locked{background:linear-gradient(145deg,#f5efe6,#e7eaf3);border:1px solid #e3dfdc}
+.ps-memory-seal{padding:16px 8px;text-align:center;color:#8e7b80;border:1px dashed #cbbfc5;border-radius:10px;background:#ffffff4d;letter-spacing:.08em;font-size:13px}
+.ps-memory-card .ps-actions{justify-content:flex-end}.ps-memory-card .ps-actions .ps-btn{font-size:12px;min-height:33px;border-radius:9px!important}
+dialog.ps-overlay:has(.ps-capsule-popup){position:fixed!important;inset:0!important;margin:0!important;max-width:none!important;max-height:none!important;width:100%!important;height:100%!important;height:100dvh!important;padding:12px!important;box-sizing:border-box!important;border:0!important;background:#25354a70!important;overflow:auto!important;align-items:safe center;justify-items:center}
+.ps-overlay .ps-capsule-popup{background:radial-gradient(ellipse at top,#fffdf8,#e9e4ed 70%,#dce6f4);border-radius:22px!important;margin:auto;max-height:calc(100dvh - 24px)}
+.ps-capsule-popup h2{font-size:clamp(24px,7vw,33px);color:#786b85}.ps-capsule-popup .ps-portrait{max-width:150px;margin:12px auto}.ps-capsule-popup .ps-primary{margin:5px 0;border-radius:12px!important}
+@media(max-width:350px){#ps-standalone .ps-app-nav{padding-left:2px;padding-right:2px}#ps-standalone .ps-app-tab{font-size:10px}}
