@@ -14,7 +14,7 @@
 .ps-app-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));flex:none;gap:0;padding:7px 9px calc(7px + env(safe-area-inset-bottom,0px));background:#fcfdff;border-top:1px solid #dce3ef;box-shadow:0 -5px 20px #556b8d09}
 .ps-app .ps-app-tab{background:transparent;border:0;border-radius:10px;display:grid;place-items:center;gap:1px;padding:4px 0;min-height:50px;min-width:0;font-size:11px;font-weight:500;color:#8997ab}
 .ps-app .ps-app-tab.ps-active{background:#eaf0f8;color:#526f99;font-weight:650}.ps-app-icon{font:25px/1.15 system-ui,sans-serif;display:block}
-#ps-app-shortcut{display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:0 5px;cursor:pointer;opacity:.8}#ps-app-shortcut:focus-visible{outline:1px solid currentColor;outline-offset:-2px}#ps-app-shortcut:hover{opacity:1}
+
 .ps-dossier{background:white;border:1px solid #dce3ef;border-radius:22px;overflow:hidden;box-shadow:0 5px 16px #526c9010;text-align:left}
 .ps-dossier-cover{padding:22px 17px 15px;background:linear-gradient(145deg,#e2eaf7,#f7f9fd);background:linear-gradient(145deg,color-mix(in srgb,var(--ps-accent) 24%,white),#f7f9fd)}
 .ps-dossier-hero{display:flex;gap:15px;align-items:center}.ps-dossier-hero .ps-portrait{width:96px;height:116px;border:3px solid white;border-radius:13px;box-shadow:0 5px 15px #61789f24}.ps-dossier-hero .ps-meta{gap:5px}.ps-dossier-kicker{font-size:9px!important;letter-spacing:.12em;font-family:system-ui,sans-serif;color:#7186a5!important}.ps-dossier-name{font-size:clamp(19px,6vw,28px);line-height:1.2;letter-spacing:.04em;color:#3f5370}.ps-dossier-en{font:italic 12px/1.4 Georgia,serif;color:#7086a5;overflow-wrap:anywhere}
@@ -41,3 +41,6 @@ dialog#ps-standalone[hidden]{display:none!important}
 #ps-standalone .ps-report-controls .ps-btn{min-width:44px}
 #ps-standalone .ps-report-controls .ps-btn:disabled{opacity:.45;cursor:default}
 @media(max-height:420px){#ps-standalone .ps-report-in-app .ps-report-card{padding-top:5px;padding-bottom:5px;gap:3px}#ps-standalone .ps-report-story{gap:6px;padding:5px}#ps-standalone .ps-report-art{font-size:40px}}
+
+/* Native extension panel launcher only. */
+#ps-settings-launch{margin:6px 0;width:100%}#ps-settings-launch>button{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;min-height:34px;cursor:pointer}
