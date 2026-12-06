@@ -165,3 +165,85 @@ dialog.ps-overlay:has(.ps-capsule-popup){position:fixed!important;inset:0!import
 @media(min-width:560px){.ps-badge-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
 #ps-app-memories .ps-badge-export{min-height:28px;font-size:10px;padding:4px 8px;border-radius:8px!important;margin-top:3px}
+
+/* v0.9 editorial system — scoped to PurrStats, never the native tavern */
+#ps-standalone.ps-app{--ps-ink:#344963;--ps-muted:#6c819b;--ps-line:#dce4ee;background:#eef2f7!important;font-family:inherit;letter-spacing:.015em}
+#ps-standalone .ps-app-top{background:#fafcfe!important;border-bottom:1px solid #dce5ef;box-shadow:0 4px 18px #36537308;padding-inline:17px}
+#ps-standalone .ps-app-brand strong{font-size:17px;font-weight:650;letter-spacing:.09em}
+#ps-standalone .ps-app-brand small{font-size:9px;letter-spacing:.26em}
+#ps-standalone .ps-app-mark{font-size:23px;color:#7995b9}
+#ps-standalone .ps-app-main{background:radial-gradient(ellipse at 100% 0,#dce7f446,transparent 55%),#eef2f7}
+#ps-standalone .ps-app-view{max-width:760px}
+#ps-standalone .ps-app-nav{background:#fbfcff;border-top:1px solid #dce5ef;padding-top:8px;gap:2px}
+#ps-standalone .ps-app-nav .ps-app-tab{border-radius:13px!important;min-height:51px;color:#74849a;font-size:10px;line-height:1.4}
+#ps-standalone .ps-app-nav .ps-app-tab.ps-active{color:#45668f;background:#e5edf8!important}
+#ps-standalone .ps-app-icon{display:grid;place-items:center;width:24px;height:24px}
+#ps-standalone .ps-app-icon svg{display:block;width:21px;height:21px}
+#ps-standalone .ps-head{position:relative;isolation:isolate;overflow:hidden;padding:26px 20px;border-radius:20px;background:linear-gradient(125deg,#dbe7f6,#f7f9fe 72%)!important;border:1px solid #d6e0ee}
+#ps-standalone .ps-head:after{content:"";position:absolute;z-index:-1;width:160px;height:160px;right:-32px;top:-48px;border:1px solid #90a7c44f;border-radius:50%;box-shadow:0 0 0 13px #b0c2da25,0 0 0 26px #b0c2da19}
+#ps-standalone .ps-head small{letter-spacing:.17em;font-size:10px;color:#6a85a7}
+#ps-standalone .ps-head h2{font-size:27px;letter-spacing:.06em;margin:8px 0;color:#3c5576}
+#ps-standalone .ps-head p{font-size:12px;color:#657c99}
+#ps-standalone .ps-btn{border-radius:11px!important;min-height:39px;transition:background .16s,color .16s,opacity .16s;letter-spacing:.015em}
+#ps-standalone .ps-btn:active:not(:disabled){filter:brightness(.95)}
+#ps-standalone .ps-btn:disabled{opacity:.48;cursor:default}
+#ps-standalone .ps-primary:not(.ps-app-tab){background:#6583a9!important;color:#fff!important;border-color:transparent!important}
+#ps-standalone .ps-input{border-radius:11px!important;border:1px solid #dce5ef!important;background:#f9fbfe!important;padding:10px 12px!important;color:#344963!important;min-width:0}
+#ps-standalone .ps-input:focus{outline:2px solid #91a9c8!important;outline-offset:1px}
+#ps-standalone .ps-input[type=date],#ps-standalone .ps-input[type=number],#ps-standalone select.ps-input{min-height:43px;font-variant-numeric:tabular-nums}
+#ps-standalone .ps-stat,#ps-standalone .ps-stat-box,#ps-standalone .ps-calendar{border-radius:17px;border:1px solid #e1e7f0;box-shadow:0 3px 12px #48678b08}
+#ps-standalone .ps-stat{padding:16px 13px}
+#ps-standalone .ps-stat strong{font-weight:650;letter-spacing:-.035em}
+#ps-standalone .ps-dossier{border-radius:23px;box-shadow:0 5px 23px #46618a0c}
+#ps-standalone .ps-dossier-cover{padding:24px 19px 18px}
+#ps-standalone .ps-dossier-hero .ps-portrait{border-radius:46px 46px 13px 13px;border-width:3px}
+#ps-standalone .ps-world-panel,#ps-standalone .ps-birthday-panel{border-radius:17px;padding:16px}
+#ps-standalone .ps-dossier-edit>.ps-summary{padding:14px;min-height:44px}
+#ps-standalone .ps-memory-card,#ps-standalone .ps-memory-section,#ps-standalone .ps-memory-compose:not(:empty){border-radius:18px;box-shadow:0 3px 15px #53658208}
+#ps-standalone .ps-museum-head{padding:20px 17px}
+#ps-standalone .ps-medallion{box-shadow:0 6px 12px #6a789622,inset 0 0 0 3px #ffffff80}
+#ps-standalone .ps-museum-book-cover{border-radius:3px 9px 9px 3px}
+#ps-standalone .ps-theme-cover{display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;padding:24px 12px;min-height:260px;color:var(--ps-r-ink);background:var(--ps-r-paper);border:1px solid var(--ps-r-accent);border-radius:20px;position:relative;overflow:hidden}
+#ps-standalone .ps-theme-cover h3{color:inherit;font:25px/1.5 Georgia,serif;letter-spacing:.16em}
+#ps-standalone .ps-theme-cover small{font:10px/1.5 system-ui,sans-serif;letter-spacing:.18em}
+#ps-standalone .ps-theme-cover .ps-editorial-art{width:min(54%,160px);color:var(--ps-r-accent)}
+#ps-standalone .ps-report-in-app{background:#e3e8f0!important}
+#ps-standalone .ps-report-in-app .ps-editorial{--ps-r-bg:#e8eef7;--ps-r-paper:#f9fbff;--ps-r-ink:#385171;--ps-r-accent:#7899bd;isolation:isolate;position:relative;display:flex;flex-direction:column;color:var(--ps-r-ink)!important;background:radial-gradient(ellipse at 85% 0,var(--ps-r-paper),transparent 55%),linear-gradient(155deg,var(--ps-r-paper),var(--ps-r-bg))!important;padding:calc(12px + env(safe-area-inset-top,0px)) 18px calc(12px + env(safe-area-inset-bottom,0px));max-width:600px;gap:8px}
+#ps-standalone .ps-editorial:before{content:"";position:absolute;inset:62px 10px 62px;border:1px solid var(--ps-r-accent);opacity:.24;pointer-events:none;z-index:-1}
+#ps-standalone .ps-editorial.ps-birthday-custom{background-image:linear-gradient(150deg,var(--ps-r-paper),transparent),var(--ps-birthday-bg)!important;background-position:center!important;background-size:cover!important}
+#ps-standalone .ps-editorial .ps-report-top{display:flex;align-items:center;gap:7px;min-height:39px;flex-wrap:wrap}
+#ps-standalone .ps-editorial .ps-report-top>small{font-size:9px;letter-spacing:.08em;min-width:64px;color:var(--ps-r-ink);opacity:.8}
+#ps-standalone .ps-editorial .ps-player-theme{width:auto!important;max-width:98px;min-height:33px!important;padding:5px 4px!important;font-size:11px!important;color:var(--ps-r-ink)!important;background:var(--ps-r-paper)!important;border:1px solid var(--ps-r-accent)!important;border-radius:9px!important;flex:none}
+#ps-standalone .ps-editorial .ps-report-top .ps-btn,#ps-standalone .ps-editorial .ps-report-controls .ps-btn{color:var(--ps-r-ink)!important;background:var(--ps-r-paper)!important;border:1px solid var(--ps-r-accent)!important;border-radius:50%!important;min-width:37px!important;min-height:37px!important;padding:5px!important;box-shadow:none}
+#ps-standalone .ps-editorial .ps-report-top .ps-report-collect,#ps-standalone .ps-editorial .ps-report-controls .ps-report-image{border-radius:11px!important;font-size:11px!important;padding:7px 9px!important}
+#ps-standalone .ps-editorial .ps-report-story{padding:15px 9px;gap:14px;min-height:100%;justify-content:center;text-align:center}
+#ps-standalone .ps-editorial .ps-editorial-kicker,#ps-standalone .ps-editorial .ps-editorial-footer{font:10px/1.6 system-ui,sans-serif;letter-spacing:.17em;color:var(--ps-r-ink);opacity:.7}
+#ps-standalone .ps-editorial .ps-editorial-art{width:min(84%,280px);flex:none;color:var(--ps-r-accent);margin:4px auto}
+#ps-standalone .ps-editorial-art svg{display:block;width:100%;height:auto}
+#ps-standalone .ps-editorial .ps-editorial-copy{width:100%;display:flex;flex-direction:column;align-items:center;gap:13px;min-width:0}
+#ps-standalone .ps-editorial h2{font-family:Georgia,"Noto Serif CJK SC","Songti SC",serif;font-size:clamp(16px,4.8vw,22px);font-weight:500;line-height:1.65;letter-spacing:.06em;color:inherit}
+#ps-standalone .ps-editorial h1{font-size:clamp(25px,8.3vw,48px);font-weight:650;line-height:1.2;letter-spacing:-.035em;font-variant-numeric:tabular-nums;color:inherit}
+#ps-standalone .ps-editorial p{font-size:13px;line-height:1.9;white-space:pre-wrap;opacity:.86;max-width:100%;overflow-wrap:anywhere;color:inherit}
+#ps-standalone .ps-editorial-rule{width:60px;height:1px;background:var(--ps-r-accent);opacity:.85;margin:2px 0}
+#ps-standalone .ps-editorial .ps-oc-report-portrait{width:min(64%,230px);max-height:35dvh;border-color:var(--ps-r-paper);box-shadow:0 7px 24px #172b4b20}
+#ps-standalone .ps-layout-cover h1{font-family:Georgia,"Noto Serif CJK SC",serif;letter-spacing:.06em}
+#ps-standalone .ps-layout-book .ps-editorial-art{width:min(76%,240px)}
+#ps-standalone .ps-layout-book h1{font-size:clamp(29px,9vw,52px)}
+#ps-standalone .ps-layout-clock .ps-editorial-art{width:min(74%,235px)}
+#ps-standalone .ps-layout-letter .ps-editorial-copy{padding:13px 12px;border:1px solid var(--ps-r-accent);border-radius:12px;background:var(--ps-r-paper)}
+#ps-standalone .ps-layout-letter h1{font-size:clamp(21px,6vw,32px);white-space:pre-wrap}
+#ps-standalone .ps-layout-world .ps-editorial-art{width:min(90%,300px)}
+#ps-standalone .ps-editorial .ps-editorial-dots{display:flex;flex-wrap:nowrap;justify-content:center;gap:4px;min-height:15px;padding:4px 0}
+#ps-standalone .ps-editorial .ps-editorial-dots .ps-btn{flex:0 1 9px;min-width:0!important;width:9px!important;height:7px!important;min-height:7px!important;padding:0!important;font-size:0!important;overflow:hidden;border:0!important;border-radius:8px!important;background:var(--ps-r-accent)!important;opacity:.38}
+#ps-standalone .ps-editorial .ps-editorial-dots .ps-primary{opacity:1;flex-basis:17px;width:17px!important;background:var(--ps-r-ink)!important}
+#ps-standalone .ps-editorial .ps-report-controls{justify-content:space-between;gap:8px}
+#ps-standalone .ps-editorial .ps-report-controls small{font-variant-numeric:tabular-nums;letter-spacing:.08em}
+#ps-standalone .ps-editorial .ps-report-story{animation:ps-editorial-in .26s ease-out}
+@keyframes ps-editorial-in{from{opacity:.2;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#ps-standalone .ps-editorial .ps-report-story{animation:none}}
+@media(max-height:540px){#ps-standalone .ps-editorial .ps-report-story{gap:7px;padding:7px}#ps-standalone .ps-editorial .ps-editorial-art{width:min(45%,140px)}#ps-standalone .ps-editorial .ps-editorial-copy{gap:7px}#ps-standalone .ps-editorial .ps-oc-report-portrait{max-height:120px;width:auto}#ps-standalone .ps-editorial h1{font-size:26px}}
+@media(max-width:350px){#ps-standalone .ps-report-in-app .ps-editorial{padding-left:10px;padding-right:10px}#ps-standalone .ps-editorial .ps-report-top{gap:4px}#ps-standalone .ps-editorial .ps-player-theme{max-width:83px}#ps-standalone .ps-editorial .ps-report-top>small{font-size:8px}}
+/* Preserve birthday dialog dimensions; polish standalone reminder controls only. */
+.ps-overlay .ps-celebrate{border-radius:24px!important}
+.ps-overlay .ps-celebrate .ps-btn{border-radius:12px!important}
+.ps-overlay .ps-celebrate .ps-close{border-radius:50%!important}
